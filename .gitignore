@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Azure credentials (if using .env files)
+.env
+*.env
+
+# Database files
+*.mdf
+*.ldf
+
+# Logs
+*.log
+
+# Output
+output/
+temp/

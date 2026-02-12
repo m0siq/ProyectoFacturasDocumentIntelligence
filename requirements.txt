@@ -1,0 +1,14 @@
+# Invoice Extraction System - Python Dependencies
+
+# Azure Document Intelligence for PDF invoice extraction
+azure-ai-formrecognizer==3.3.2
+
+# SQL Server database connectivity
+pyodbc==5.0.1
+
+# Date/time handling (standard library, but listing for clarity)
+# datetime - built-in
+
+# OS and file operations (standard library)
+# os - built-in
+# pathlib - built-in
